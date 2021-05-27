@@ -7,5 +7,6 @@
 7. go to forked repo and contribute -> create a pull request
 
 your pull request will be merged
+
 8. go to the forked repo and fetch upstream
 9. pull changes to your machine
