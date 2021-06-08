@@ -67,9 +67,25 @@
     },
     {
       classes: {
+        containerClasses: 'bg-gray-100 relative px-5 sm:px-0 py-20 my-20',
+        sectionTitleClasses: 'max-w-screen-xl mx-auto',
+        olClasses: 'max-w-screen-xl mx-auto flex gap-2'
+      },
+      widget: {
+        name: 'ListWidget',
+        component: 'ListHorizontal',
+        title: 'Trends For You',
+        type: 'tags',
+        count: 10,
+        order: 'desc',
+        orderBy: 'count'
+      }
+    },
+    {
+      classes: {
         containerClasses: 'max-w-screen-xl mx-auto relative my-20 p-5 sm:p-0',
         olClasses: 'grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 mb-10',
-        imageClasses: 'h-48'
+        imageClasses: 'h-52'
       },
       widget: {
         name: 'Posts',
@@ -86,13 +102,34 @@
     },
     {
       classes: {
-        containerClasses: 'max-w-screen-xl mx-auto relative my-20 p-5 sm:p-0',
-        olClasses: 'grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 mb-10',
-        imageClasses: 'h-48'
+        containerClasses: 'bg-gray-100 relative my-20 px-5 sm:px-0 py-20',
+        sectionTitleClasses: 'max-w-screen-xl mx-auto',
+        olClasses:
+          'max-w-screen-xl mx-auto grid grid-cols-1 sm:grid-cols-12 gap-10 mb-10 place-items-start place-content-stretch',
+        imageClasses: 'h-52'
       },
       widget: {
         name: 'Posts',
-        component: 'GridCols',
+        component: 'GridCols2',
+        title: 'Art & Culture',
+        slug: 'art-culture',
+        type: 'categories',
+        type_id: 423715388,
+        orderBy: 'id',
+        order: 'desc',
+        paginationStyle: 'loadmore',
+        count: 6
+      }
+    },
+    {
+      classes: {
+        containerClasses: 'max-w-screen-xl mx-auto relative my-20 p-5 sm:p-0',
+        olClasses: 'grid grid-cols-1 sm:grid-cols-12 gap-10 mb-10',
+        imageClasses: 'h-52'
+      },
+      widget: {
+        name: 'Posts',
+        component: 'GridCols3',
         title: 'Church',
         slug: 'church-news',
         type: 'categories',
@@ -100,7 +137,7 @@
         orderBy: 'id',
         order: 'desc',
         paginationStyle: 'loadmore',
-        count: 3
+        count: 5
       }
     },
     {
@@ -122,26 +159,6 @@
         order: 'desc',
         paginationStyle: 'loadmore',
         count: 4
-      }
-    },
-    {
-      classes: {
-        containerClasses: 'bg-gray-100 relative my-20 px-5 sm:px-0 py-20',
-        sectionTitleClasses: 'max-w-screen-xl mx-auto',
-        olClasses: 'max-w-screen-xl mx-auto grid grid-cols-1 sm:grid-cols-12 gap-10 mb-10',
-        imageClasses: 'h-80'
-      },
-      widget: {
-        name: 'Posts',
-        component: 'GridCols2',
-        title: 'Daily Prayers',
-        slug: 'daily-prayers',
-        type: 'categories',
-        type_id: 423716374,
-        orderBy: 'id',
-        order: 'desc',
-        paginationStyle: 'loadmore',
-        count: 6
       }
     },
     {
